@@ -1,0 +1,1482 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sinode (KINGMI) di Tanah Papua</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top">
+    <div class="container-xl">
+      <a class="navbar-brand d-flex align-items-center gap-3" href="#" onclick="showPage('beranda')">
+        <div class="brand-logo-wrap">
+          <img src="logo.png" alt="Logo KINGMI" class="brand-logo" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">KINGMI</span>
+          <span class="brand-sub">di Tanah Papua</span>
+        </div>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <i class="fas fa-bars"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item">
+            <a class="nav-link nav-btn" href="#" onclick="showPage('beranda')"><i
+                class="fas fa-home me-1"></i>Beranda</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link nav-btn dropdown-toggle" href="#" data-bs-toggle="dropdown">
+              <i class="fas fa-church me-1"></i>Profil
+            </a>
+            <ul class="dropdown-menu dropdown-dark-custom">
+              <li><a class="dropdown-item" href="#" onclick="showPage('sejarah')"><i
+                    class="fas fa-scroll me-2"></i>Sejarah</a></li>
+              <li><a class="dropdown-item" href="#" onclick="showPage('visi-misi')"><i class="fas fa-eye me-2"></i>Visi
+                  & Misi</a></li>
+              <li><a class="dropdown-item" href="#" onclick="showPage('struktur')"><i
+                    class="fas fa-sitemap me-2"></i>Struktur Organisasi</a></li>
+              <li><a class="dropdown-item" href="#" onclick="showPage('logo')"><i class="fas fa-star me-2"></i>Logo &
+                  Lambang</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link nav-btn dropdown-toggle" href="#" data-bs-toggle="dropdown">
+              <i class="fas fa-layer-group me-1"></i>Departemen
+            </a>
+            <ul class="dropdown-menu dropdown-dark-custom">
+              <li><a class="dropdown-item" href="#" onclick="showPage('departemen')"><i class="fas fa-th me-2"></i>Semua
+                  Departemen</a></li>
+              <li>
+                <hr class="dropdown-divider-gold">
+              </li>
+              <li><a class="dropdown-item" href="#" onclick="showDept('penginjilan')"><i
+                    class="fas fa-cross me-2"></i>Penginjilan</a></li>
+              <li><a class="dropdown-item" href="#" onclick="showDept('keuangan')"><i
+                    class="fas fa-coins me-2"></i>Keuangan</a></li>
+              <li><a class="dropdown-item" href="#" onclick="showDept('litbang')"><i
+                    class="fas fa-book-open me-2"></i>Litbang</a></li>
+              <li><a class="dropdown-item" href="#" onclick="showDept('perkarya')"><i
+                    class="fas fa-hands-helping me-2"></i>Perkarya</a></li>
+              <li><a class="dropdown-item" href="#" onclick="showDept('perempuan')"><i
+                    class="fas fa-female me-2"></i>Pelayanan Perempuan</a></li>
+              <li><a class="dropdown-item" href="#" onclick="showDept('pemuda')"><i
+                    class="fas fa-users me-2"></i>Pemuda</a></li>
+              <li><a class="dropdown-item" href="#" onclick="showDept('anak')"><i class="fas fa-child me-2"></i>Anak &
+                  Remaja</a></li>
+              <li><a class="dropdown-item" href="#" onclick="showDept('profesional')"><i
+                    class="fas fa-briefcase me-2"></i>Kaum Profesional</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link nav-btn dropdown-toggle" href="#" data-bs-toggle="dropdown">
+              <i class="fas fa-map-marked-alt me-1"></i>Data Gereja
+            </a>
+            <ul class="dropdown-menu dropdown-dark-custom">
+              <li><a class="dropdown-item" href="#" onclick="showPage('direktori')"><i
+                    class="fas fa-search me-2"></i>Direktori Gereja</a></li>
+              <li><a class="dropdown-item" href="#" onclick="showPage('peta')"><i class="fas fa-map me-2"></i>Peta
+                  Sebaran</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-btn" href="#" onclick="showPage('media')"><i class="fas fa-newspaper me-1"></i>Media
+              & Berita</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-btn" href="#" onclick="showPage('unduhan')"><i
+                class="fas fa-download me-1"></i>Unduhan</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-btn" href="#" onclick="showPage('kalender')"><i
+                class="fas fa-calendar-alt me-1"></i>Kalender</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-btn nav-btn-gold" href="#" onclick="showPage('donasi')"><i
+                class="fas fa-heart me-1"></i>Persembahan</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-btn" href="#" onclick="showPage('kontak')"><i
+                class="fas fa-envelope me-1"></i>Kontak</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== PAGES WRAPPER ===== -->
+  <main id="appRoot">
+
+    <!-- ========== PAGE: BERANDA ========== -->
+    <section id="page-beranda" class="page active">
+
+      <!-- Hero -->
+      <div class="hero-section" id="heroTop">
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" id="particles"></div>
+        <div class="container-xl h-100 d-flex align-items-center">
+          <div class="hero-content text-center w-100">
+            <div class="hero-cross-ornament"><i class="fas fa-cross"></i></div>
+            <p class="hero-tagline">Resmi Milik Sinode</p>
+            <h1 class="hero-title">Gereja Kemah Injil (KINGMI)</h1>
+            <h2 class="hero-subtitle">di Tanah Papua</h2>
+            <div class="hero-divider"><span></span><i class="fas fa-dove"></i><span></span></div>
+            <p class="hero-verse">"Pergilah ke seluruh dunia, beritakanlah Injil kepada segala makhluk."</p>
+            <p class="hero-verse-ref">— Markus 16:15 —</p>
+            <div class="hero-actions mt-4">
+              <button class="btn btn-gold-hero me-3" onclick="showPage('profil')"><i
+                  class="fas fa-church me-2"></i>Tentang Kami</button>
+              <button class="btn btn-outline-hero" onclick="showPage('media')"><i
+                  class="fas fa-newspaper me-2"></i>Berita Terkini</button>
+            </div>
+          </div>
+        </div>
+        <div class="hero-scroll-hint">
+          <i class="fas fa-chevron-down"></i>
+        </div>
+      </div>
+
+      <!-- Ayat Harian -->
+      <div class="ayat-harian-strip">
+        <div class="container-xl">
+          <div class="d-flex align-items-center justify-content-center gap-3 flex-wrap">
+            <i class="fas fa-bible text-gold fs-4"></i>
+            <div class="text-center">
+              <span class="ayat-label">AYAT HARI INI</span>
+              <p class="ayat-text mb-0">"Sebab begitu besar kasih Allah akan dunia ini, sehingga Ia telah mengaruniakan
+                Anak-Nya yang tunggal..." — <em>Yohanes 3:16</em></p>
+            </div>
+            <i class="fas fa-bible text-gold fs-4"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats Bar -->
+      <div class="stats-strip">
+        <div class="container-xl">
+          <div class="row g-0 text-center">
+            <div class="col-6 col-md-3 stat-item">
+              <span class="stat-number" data-count="247">0</span>
+              <span class="stat-label">Jemaat Lokal</span>
+            </div>
+            <div class="col-6 col-md-3 stat-item">
+              <span class="stat-number" data-count="12">0</span>
+              <span class="stat-label">Wilayah Pelayanan</span>
+            </div>
+            <div class="col-6 col-md-3 stat-item">
+              <span class="stat-number" data-count="8">0</span>
+              <span class="stat-label">Departemen</span>
+            </div>
+            <div class="col-6 col-md-3 stat-item">
+              <span class="stat-number" data-count="1954">0</span>
+              <span class="stat-label">Tahun Berdiri</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Berita Terbaru -->
+      <div class="section-container">
+        <div class="container-xl">
+          <div class="section-header text-center mb-5">
+            <p class="section-overtitle">INFORMASI TERKINI</p>
+            <h2 class="section-title">Berita & Pengumuman</h2>
+            <div class="title-ornament"><span></span><i class="fas fa-cross text-gold"></i><span></span></div>
+          </div>
+          <div class="row g-4">
+            <div class="col-lg-4 col-md-6" data-aos="fade-up">
+              <div class="news-card">
+                <div class="news-img-wrap">
+                  <img src="https://placehold.co/500x300" alt="Berita" />
+                  <span class="news-badge">Pengumuman</span>
+                </div>
+                <div class="news-body">
+                  <p class="news-date"><i class="fas fa-calendar me-1"></i>15 Juni 2025</p>
+                  <h5 class="news-title">Sidang Sinode KINGMI Papua ke-XXIV akan Diselenggarakan di Jayapura</h5>
+                  <p class="news-excerpt">Sidang Sinode tahun ini akan membahas program pelayanan 5 tahun ke depan dan
+                    pemilihan pengurus baru...</p>
+                  <a href="#" class="news-link">Baca Selengkapnya <i class="fas fa-arrow-right ms-1"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+              <div class="news-card">
+                <div class="news-img-wrap">
+                  <img src="https://placehold.co/500x300" alt="Berita" />
+                  <span class="news-badge badge-red">Kegiatan</span>
+                </div>
+                <div class="news-body">
+                  <p class="news-date"><i class="fas fa-calendar me-1"></i>3 Juni 2025</p>
+                  <h5 class="news-title">Seminar Penguatan Iman dan Keluarga Kristen Se-Papua</h5>
+                  <p class="news-excerpt">Departemen Pemuda KINGMI mengadakan seminar bersama yang dihadiri ratusan
+                    peserta dari seluruh penjuru Papua...</p>
+                  <a href="#" class="news-link">Baca Selengkapnya <i class="fas fa-arrow-right ms-1"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+              <div class="news-card">
+                <div class="news-img-wrap">
+                  <img src="https://placehold.co/500x300" alt="Berita" />
+                  <span class="news-badge badge-blue">Pelayanan</span>
+                </div>
+                <div class="news-body">
+                  <p class="news-date"><i class="fas fa-calendar me-1"></i>28 Mei 2025</p>
+                  <h5 class="news-title">Tim Misi Penginjilan Jangkau 3 Kampung Terpencil di Pegunungan Bintang</h5>
+                  <p class="news-excerpt">Departemen Penginjilan berhasil menjangkau tiga kampung yang selama ini belum
+                    mengenal Injil Kristus...</p>
+                  <a href="#" class="news-link">Baca Selengkapnya <i class="fas fa-arrow-right ms-1"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="text-center mt-5">
+            <button class="btn btn-outline-gold" onclick="showPage('media')"><i class="fas fa-newspaper me-2"></i>Lihat
+              Semua Berita</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Layanan Quick Access -->
+      <div class="quicklinks-section">
+        <div class="container-xl">
+          <div class="section-header text-center mb-5">
+            <p class="section-overtitle">AKSES CEPAT</p>
+            <h2 class="section-title">Layanan Digital</h2>
+            <div class="title-ornament"><span></span><i class="fas fa-cross text-gold"></i><span></span></div>
+          </div>
+          <div class="row g-4 justify-content-center">
+            <div class="col-6 col-md-3 col-lg-2">
+              <div class="quick-card" onclick="showPage('kalender')">
+                <div class="quick-icon"><i class="fas fa-calendar-check"></i></div>
+                <p>Jadwal Ibadah</p>
+              </div>
+            </div>
+            <div class="col-6 col-md-3 col-lg-2">
+              <div class="quick-card" onclick="showPage('donasi')">
+                <div class="quick-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                <p>Persembahan</p>
+              </div>
+            </div>
+            <div class="col-6 col-md-3 col-lg-2">
+              <div class="quick-card" onclick="showPage('direktori')">
+                <div class="quick-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <p>Cari Gereja</p>
+              </div>
+            </div>
+            <div class="col-6 col-md-3 col-lg-2">
+              <div class="quick-card" onclick="showPage('unduhan')">
+                <div class="quick-icon"><i class="fas fa-file-download"></i></div>
+                <p>Unduhan Dokumen</p>
+              </div>
+            </div>
+            <div class="col-6 col-md-3 col-lg-2">
+              <div class="quick-card" onclick="showPage('media')">
+                <div class="quick-icon"><i class="fas fa-photo-video"></i></div>
+                <p>Galeri Media</p>
+              </div>
+            </div>
+            <div class="col-6 col-md-3 col-lg-2">
+              <div class="quick-card" onclick="showPage('kontak')">
+                <div class="quick-icon"><i class="fas fa-envelope"></i></div>
+                <p>Hubungi Kami</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Departemen Preview -->
+      <div class="section-container bg-dark-maroon">
+        <div class="container-xl">
+          <div class="section-header text-center mb-5">
+            <p class="section-overtitle">BIDANG KERJA</p>
+            <h2 class="section-title text-gold">Departemen & Bidang Pelayanan</h2>
+            <div class="title-ornament"><span></span><i class="fas fa-cross text-gold"></i><span></span></div>
+          </div>
+          <div class="row g-3">
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="dept-mini-card" onclick="showDept('penginjilan')"><i
+                  class="fas fa-cross"></i><span>Penginjilan</span></div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="dept-mini-card" onclick="showDept('keuangan')"><i
+                  class="fas fa-coins"></i><span>Keuangan</span></div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="dept-mini-card" onclick="showDept('litbang')"><i
+                  class="fas fa-book-open"></i><span>Litbang</span></div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="dept-mini-card" onclick="showDept('perkarya')"><i
+                  class="fas fa-hands-helping"></i><span>Perkarya</span></div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="dept-mini-card" onclick="showDept('perempuan')"><i class="fas fa-female"></i><span>Pelayanan
+                  Perempuan</span></div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="dept-mini-card" onclick="showDept('pemuda')"><i class="fas fa-users"></i><span>Pemuda</span>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="dept-mini-card" onclick="showDept('anak')"><i class="fas fa-child"></i><span>Anak &
+                  Remaja</span></div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="dept-mini-card" onclick="showDept('profesional')"><i class="fas fa-briefcase"></i><span>Kaum
+                  Profesional</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PAGE: SEJARAH ========== -->
+    <section id="page-sejarah" class="page">
+      <div class="page-hero-sm">
+        <div class="page-hero-overlay"></div>
+        <div class="container-xl text-center py-5">
+          <p class="section-overtitle">PROFIL SINODE</p>
+          <h1 class="page-hero-title">Sejarah KINGMI Papua</h1>
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb justify-content-center">
+              <li class="breadcrumb-item"><a href="#" onclick="showPage('beranda')" class="text-gold">Beranda</a></li>
+              <li class="breadcrumb-item text-white active">Sejarah</li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+      <div class="section-container">
+        <div class="container-xl">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-5">
+              <img src="https://placehold.co/500x500" class="rounded-ornament w-100" alt="Kantor Pusat KINGMI" />
+            </div>
+            <div class="col-lg-7">
+              <div class="content-block">
+                <p class="section-overtitle">AWAL MULA</p>
+                <h2 class="section-title">Perjalanan Iman di Bumi Cenderawasih</h2>
+                <div class="title-ornament mb-4"><span></span><i class="fas fa-cross text-gold"></i><span></span></div>
+                <p class="content-text">Kemah Injil Indonesia (KINGMI) di Tanah Papua merupakan salah satu sinode gereja
+                  yang lahir dari buah pelayanan misi C&MA (Christian and Missionary Alliance) yang masuk ke tanah Papua
+                  sejak awal abad ke-20. Para misionaris pertama membawa terang Injil ke tengah masyarakat Papua dengan
+                  penuh pengorbanan.</p>
+                <p class="content-text">Tahun <strong class="text-gold">1954</strong> menjadi tonggak sejarah penting
+                  ketika sinode secara resmi terbentuk dan mulai melembaga. Semangat misi yang menggebu mendorong jemaat
+                  untuk terus berkembang dari satu daerah ke daerah lain di seluruh Tanah Papua.</p>
+                <p class="content-text">Kini, KINGMI Papua telah berkembang menjadi sinode besar dengan ratusan jemaat
+                  lokal yang tersebar dari pesisir hingga pegunungan, dari kota besar hingga kampung-kampung terpencil
+                  yang hanya bisa dijangkau melalui pesawat kecil.</p>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-section mt-5">
+            <h3 class="text-gold text-center mb-5"><i class="fas fa-history me-2"></i>Tonggak Sejarah</h3>
+            <div class="timeline">
+              <div class="timeline-item left">
+                <div class="tl-content"><span class="tl-year">1910</span>
+                  <h5>Kedatangan Misionaris Pertama</h5>
+                  <p>Tim misionaris C&MA tiba di Papua membawa Injil pertama kali.</p>
+                </div>
+              </div>
+              <div class="timeline-item right">
+                <div class="tl-content"><span class="tl-year">1930</span>
+                  <h5>Gereja Pertama Berdiri</h5>
+                  <p>Jemaat lokal pertama resmi berdiri di wilayah pesisir.</p>
+                </div>
+              </div>
+              <div class="timeline-item left">
+                <div class="tl-content"><span class="tl-year">1954</span>
+                  <h5>Sinode KINGMI Terbentuk</h5>
+                  <p>Pembentukan Sinode Kemah Injil Indonesia di Papua secara resmi.</p>
+                </div>
+              </div>
+              <div class="timeline-item right">
+                <div class="tl-content"><span class="tl-year">1975</span>
+                  <h5>Ekspansi ke Pegunungan</h5>
+                  <p>Misi menjangkau suku-suku pedalaman di pegunungan tengah Papua.</p>
+                </div>
+              </div>
+              <div class="timeline-item left">
+                <div class="tl-content"><span class="tl-year">2000</span>
+                  <h5>Era Reformasi Pelayanan</h5>
+                  <p>Restructurisasi organisasi sinode dengan sistem yang lebih modern.</p>
+                </div>
+              </div>
+              <div class="timeline-item right">
+                <div class="tl-content"><span class="tl-year">2024</span>
+                  <h5>247 Jemaat Lokal</h5>
+                  <p>KINGMI Papua terus bertumbuh dengan 247 jemaat aktif di 12 wilayah.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PAGE: VISI MISI ========== -->
+    <section id="page-visi-misi" class="page">
+      <div class="page-hero-sm">
+        <div class="page-hero-overlay"></div>
+        <div class="container-xl text-center py-5">
+          <p class="section-overtitle">IDENTITAS GEREJA</p>
+          <h1 class="page-hero-title">Visi & Misi</h1>
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb justify-content-center">
+              <li class="breadcrumb-item"><a href="#" onclick="showPage('beranda')" class="text-gold">Beranda</a></li>
+              <li class="breadcrumb-item text-white active">Visi & Misi</li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+      <div class="section-container">
+        <div class="container-xl">
+          <div class="row g-5">
+            <div class="col-lg-6">
+              <div class="visi-card">
+                <div class="vc-icon"><i class="fas fa-eye"></i></div>
+                <h3 class="vc-title">VISI</h3>
+                <div class="vc-divider"></div>
+                <p class="vc-text">"Menjadi gereja yang sehat, bertumbuh, dan berbuah dalam memberitakan Injil Kristus
+                  kepada seluruh lapisan masyarakat di Tanah Papua dan dunia."</p>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="visi-card misi-card">
+                <div class="vc-icon misi-icon"><i class="fas fa-bullseye"></i></div>
+                <h3 class="vc-title">MISI</h3>
+                <div class="vc-divider"></div>
+                <ul class="misi-list">
+                  <li><i class="fas fa-check-circle text-gold me-2"></i>Memberitakan Injil kepada setiap jiwa yang belum
+                    mengenal Kristus.</li>
+                  <li><i class="fas fa-check-circle text-gold me-2"></i>Membentuk jemaat yang dewasa secara rohani
+                    melalui pengajaran firman.</li>
+                  <li><i class="fas fa-check-circle text-gold me-2"></i>Mengutus dan mendukung pekerja-pekerja misi di
+                    seluruh pelosok Papua.</li>
+                  <li><i class="fas fa-check-circle text-gold me-2"></i>Melayani masyarakat secara holistik dalam bidang
+                    sosial, pendidikan, dan kesehatan.</li>
+                  <li><i class="fas fa-check-circle text-gold me-2"></i>Membangun persekutuan yang rukun dan penuh
+                    kasih.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="nilai-section mt-5">
+            <h3 class="text-center text-gold mb-4"><i class="fas fa-star me-2"></i>Nilai-Nilai Inti</h3>
+            <div class="row g-3">
+              <div class="col-md-4">
+                <div class="nilai-item"><i class="fas fa-bible"></i>
+                  <h5>Alkitab</h5>
+                  <p>Firman Tuhan sebagai satu-satunya otoritas dalam iman dan kehidupan.</p>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="nilai-item"><i class="fas fa-pray"></i>
+                  <h5>Doa</h5>
+                  <p>Doa sebagai nafas kehidupan rohani jemaat dan pelayanan sinode.</p>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="nilai-item"><i class="fas fa-hands-helping"></i>
+                  <h5>Persekutuan</h5>
+                  <p>Persekutuan yang tulus dan saling menolong sesama anggota tubuh Kristus.</p>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="nilai-item"><i class="fas fa-rocket"></i>
+                  <h5>Misi</h5>
+                  <p>Semangat amanat agung menjangkau jiwa-jiwa yang hilang.</p>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="nilai-item"><i class="fas fa-hand-holding-heart"></i>
+                  <h5>Pelayanan</h5>
+                  <p>Melayani dengan hati yang rendah hati seperti teladan Kristus.</p>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="nilai-item"><i class="fas fa-shield-alt"></i>
+                  <h5>Integritas</h5>
+                  <p>Hidup dalam kejujuran, transparansi, dan tanggung jawab moral.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PAGE: STRUKTUR ORGANISASI ========== -->
+    <section id="page-struktur" class="page">
+      <div class="page-hero-sm">
+        <div class="page-hero-overlay"></div>
+        <div class="container-xl text-center py-5">
+          <p class="section-overtitle">KEPEMIMPINAN</p>
+          <h1 class="page-hero-title">Struktur Organisasi BPH</h1>
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb justify-content-center">
+              <li class="breadcrumb-item"><a href="#" onclick="showPage('beranda')" class="text-gold">Beranda</a></li>
+              <li class="breadcrumb-item text-white active">Struktur</li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+      <div class="section-container">
+        <div class="container-xl">
+          <div class="section-header text-center mb-5">
+            <h2 class="section-title">Badan Pengurus Harian (BPH)</h2>
+            <p class="text-muted">Periode 2022 – 2027</p>
+            <div class="title-ornament"><span></span><i class="fas fa-cross text-gold"></i><span></span></div>
+          </div>
+          <!-- Ketua -->
+          <div class="row justify-content-center mb-4">
+            <div class="col-md-4">
+              <div class="org-card org-ketua">
+                <img src="https://placehold.co/200x200" class="org-photo" alt="Ketua Sinode" />
+                <div class="org-badge">Ketua Sinode</div>
+                <h4 class="org-name">Pdt. [Nama Ketua]</h4>
+                <p class="org-subtitle">S.Th., M.Div.</p>
+              </div>
+            </div>
+          </div>
+          <!-- Wakil & Sekretaris -->
+          <div class="row justify-content-center mb-4 g-3">
+            <div class="col-md-3">
+              <div class="org-card">
+                <img src="https://placehold.co/200x200" class="org-photo" alt="Wakil Ketua" />
+                <div class="org-badge org-badge-blue">Wakil Ketua I</div>
+                <h5 class="org-name">Pdt. [Nama]</h5>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="org-card">
+                <img src="https://placehold.co/200x200" class="org-photo" alt="Wakil Ketua II" />
+                <div class="org-badge org-badge-blue">Wakil Ketua II</div>
+                <h5 class="org-name">Pdt. [Nama]</h5>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="org-card">
+                <img src="https://placehold.co/200x200" class="org-photo" alt="Sekretaris" />
+                <div class="org-badge org-badge-blue">Sekretaris Umum</div>
+                <h5 class="org-name">Pdt. [Nama]</h5>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="org-card">
+                <img src="https://placehold.co/200x200" class="org-photo" alt="Bendahara" />
+                <div class="org-badge org-badge-blue">Bendahara Umum</div>
+                <h5 class="org-name">Pnt. [Nama]</h5>
+              </div>
+            </div>
+          </div>
+          <div class="text-center mt-4">
+            <a href="#" class="btn btn-outline-gold"><i class="fas fa-file-pdf me-2"></i>Unduh Struktur Lengkap
+              (PDF)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PAGE: LOGO ========== -->
+    <section id="page-logo" class="page">
+      <div class="page-hero-sm">
+        <div class="page-hero-overlay"></div>
+        <div class="container-xl text-center py-5">
+          <h1 class="page-hero-title">Logo & Lambang</h1>
+        </div>
+      </div>
+      <div class="section-container">
+        <div class="container-xl">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-5 text-center">
+              <div class="logo-display-wrap">
+                <img src="https://placehold.co/400x400" class="logo-display" alt="Logo KINGMI Papua" />
+              </div>
+            </div>
+            <div class="col-lg-7">
+              <h2 class="section-title">Makna Lambang KINGMI</h2>
+              <div class="title-ornament mb-4"><span></span><i class="fas fa-cross text-gold"></i><span></span></div>
+              <div class="makna-list">
+                <div class="makna-item"><span class="makna-icon text-gold"><i class="fas fa-cross"></i></span>
+                  <div>
+                    <h5>Salib Tengah</h5>
+                    <p>Melambangkan iman yang berpusat pada pengorbanan dan kebangkitan Yesus Kristus.</p>
+                  </div>
+                </div>
+                <div class="makna-item"><span class="makna-icon text-red"><i class="fas fa-fire"></i></span>
+                  <div>
+                    <h5>Nyala Api</h5>
+                    <p>Melambangkan semangat Roh Kudus dan api penginjilan yang tidak pernah padam.</p>
+                  </div>
+                </div>
+                <div class="makna-item"><span class="makna-icon text-blue"><i class="fas fa-mountain"></i></span>
+                  <div>
+                    <h5>Kemah / Tenda</h5>
+                    <p>Melambangkan identitas sebagai "Kemah Injil" — gereja yang selalu siap bergerak.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-4">
+                <a href="#" class="btn btn-gold me-3"><i class="fas fa-download me-2"></i>Unduh Logo PNG</a>
+                <a href="#" class="btn btn-outline-gold"><i class="fas fa-file-image me-2"></i>Unduh Logo SVG</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PAGE: DEPARTEMEN ========== -->
+    <section id="page-departemen" class="page">
+      <div class="page-hero-sm">
+        <div class="page-hero-overlay"></div>
+        <div class="container-xl text-center py-5">
+          <p class="section-overtitle">BIDANG KERJA</p>
+          <h1 class="page-hero-title">Departemen & Bidang Pelayanan</h1>
+        </div>
+      </div>
+      <div class="section-container">
+        <div class="container-xl">
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+              <div class="dept-card" onclick="showDept('penginjilan')">
+                <div class="dept-icon-wrap"><i class="fas fa-cross"></i></div>
+                <h4>Departemen Penginjilan</h4>
+                <p>Mengkoordinir kegiatan pemberitaan Injil di seluruh wilayah Papua, termasuk misi pedalaman.</p><span
+                  class="dept-link">Selengkapnya <i class="fas fa-arrow-right"></i></span>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="dept-card" onclick="showDept('keuangan')">
+                <div class="dept-icon-wrap"><i class="fas fa-coins"></i></div>
+                <h4>Departemen Keuangan</h4>
+                <p>Mengelola keuangan sinode secara transparan dan bertanggung jawab sesuai prinsip alkitabiah.</p><span
+                  class="dept-link">Selengkapnya <i class="fas fa-arrow-right"></i></span>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="dept-card" onclick="showDept('litbang')">
+                <div class="dept-icon-wrap"><i class="fas fa-book-open"></i></div>
+                <h4>Departemen Litbang</h4>
+                <p>Penelitian dan pengembangan teologi serta program-program pelayanan sinode.</p><span
+                  class="dept-link">Selengkapnya <i class="fas fa-arrow-right"></i></span>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="dept-card" onclick="showDept('perkarya')">
+                <div class="dept-icon-wrap"><i class="fas fa-hands-helping"></i></div>
+                <h4>Departemen Perkarya</h4>
+                <p>Pembinaan dan penempatan tenaga hamba Tuhan di seluruh jemaat dan pos PI.</p><span
+                  class="dept-link">Selengkapnya <i class="fas fa-arrow-right"></i></span>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="dept-card" onclick="showDept('perempuan')">
+                <div class="dept-icon-wrap"><i class="fas fa-female"></i></div>
+                <h4>Departemen Pelayanan Perempuan</h4>
+                <p>Pemberdayaan dan penguatan peran perempuan dalam pelayanan gereja.</p><span
+                  class="dept-link">Selengkapnya <i class="fas fa-arrow-right"></i></span>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="dept-card" onclick="showDept('pemuda')">
+                <div class="dept-icon-wrap"><i class="fas fa-users"></i></div>
+                <h4>Departemen Pemuda</h4>
+                <p>Pembinaan generasi muda gereja untuk menjadi pemimpin masa depan yang berkarakter Kristus.</p><span
+                  class="dept-link">Selengkapnya <i class="fas fa-arrow-right"></i></span>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="dept-card" onclick="showDept('anak')">
+                <div class="dept-icon-wrap"><i class="fas fa-child"></i></div>
+                <h4>Departemen Anak & Remaja</h4>
+                <p>Mendidik anak-anak dan remaja dalam iman Kristen sejak usia dini.</p><span
+                  class="dept-link">Selengkapnya <i class="fas fa-arrow-right"></i></span>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="dept-card" onclick="showDept('profesional')">
+                <div class="dept-icon-wrap"><i class="fas fa-briefcase"></i></div>
+                <h4>Departemen Kaum Profesional</h4>
+                <p>Menghubungkan dan memberdayakan kaum profesional Kristen Papua untuk melayani.</p><span
+                  class="dept-link">Selengkapnya <i class="fas fa-arrow-right"></i></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PAGE: DEPT DETAIL ========== -->
+    <section id="page-dept-detail" class="page">
+      <div class="page-hero-sm">
+        <div class="page-hero-overlay"></div>
+        <div class="container-xl text-center py-5">
+          <h1 class="page-hero-title" id="deptDetailTitle">Departemen</h1>
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb justify-content-center">
+              <li class="breadcrumb-item"><a href="#" onclick="showPage('beranda')" class="text-gold">Beranda</a></li>
+              <li class="breadcrumb-item"><a href="#" onclick="showPage('departemen')" class="text-gold">Departemen</a>
+              </li>
+              <li class="breadcrumb-item text-white active" id="deptBreadcrumb">Detail</li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+      <div class="section-container" id="deptDetailContent"></div>
+    </section>
+
+    <!-- ========== PAGE: AMKI ========== -->
+    <section id="page-amki" class="page">
+      <div class="page-hero-sm" style="background-image:linear-gradient(135deg,#1a0a0a 0%,#0a1a3a 100%)">
+        <div class="page-hero-overlay"></div>
+        <div class="container-xl text-center py-5">
+          <p class="section-overtitle">ORGANISASI PEMUDA</p>
+          <h1 class="page-hero-title">Angkatan Muda Kemah Injil (AMKI)</h1>
+        </div>
+      </div>
+      <div class="section-container">
+        <div class="container-xl">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-5 text-center">
+              <div class="amki-emblem"><i class="fas fa-fire fa-4x text-gold"></i>
+                <div class="amki-circle"></div>
+              </div>
+              <img src="https://placehold.co/400x300" class="rounded-ornament w-100 mt-4" alt="AMKI Papua" />
+            </div>
+            <div class="col-lg-7">
+              <p class="section-overtitle">TENTANG AMKI</p>
+              <h2 class="section-title">Generasi Muda yang Berapi-api</h2>
+              <div class="title-ornament mb-4"><span></span><i class="fas fa-cross text-gold"></i><span></span></div>
+              <p class="content-text">Angkatan Muda Kemah Injil (AMKI) Papua adalah organisasi kepemudaan di bawah
+                naungan Sinode KINGMI Papua yang berfokus pada pembinaan rohani, kepemimpinan, dan pelayanan generasi
+                muda Papua.</p>
+              <p class="content-text">AMKI menjadi wadah bagi pemuda-pemudi gereja untuk bertumbuh dalam iman,
+                mengembangkan bakat dan talenta, serta berkontribusi nyata bagi masyarakat Papua.</p>
+              <div class="row g-3 mt-3">
+                <div class="col-sm-6">
+                  <div class="amki-stat"><i class="fas fa-users text-gold me-2"></i><span>2.400+ Anggota Aktif</span>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="amki-stat"><i class="fas fa-map-marker-alt text-gold me-2"></i><span>12 Cabang
+                      Wilayah</span></div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="amki-stat"><i class="fas fa-calendar text-gold me-2"></i><span>Berdiri Sejak 1967</span>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="amki-stat"><i class="fas fa-award text-gold me-2"></i><span>Berbagai Program
+                      Unggulan</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="row g-4 mt-5">
+            <div class="col-md-4">
+              <div class="program-card"><i class="fas fa-bible"></i>
+                <h5>Retreat & KKR Pemuda</h5>
+                <p>Kegiatan rohani tahunan untuk penguatan iman generasi muda.</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="program-card"><i class="fas fa-graduation-cap"></i>
+                <h5>Beasiswa & Pendidikan</h5>
+                <p>Program dukungan pendidikan bagi pemuda berprestasi dari keluarga tidak mampu.</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="program-card"><i class="fas fa-hand-holding-heart"></i>
+                <h5>Bakti Sosial</h5>
+                <p>Kegiatan sosial kemasyarakatan sebagai wujud kasih Kristus.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PAGE: DIREKTORI ========== -->
+    <section id="page-direktori" class="page">
+      <div class="page-hero-sm">
+        <div class="page-hero-overlay"></div>
+        <div class="container-xl text-center py-5">
+          <p class="section-overtitle">DATA GEREJA</p>
+          <h1 class="page-hero-title">Direktori Gereja Lokal</h1>
+        </div>
+      </div>
+      <div class="section-container">
+        <div class="container-xl">
+          <div class="row justify-content-center mb-5">
+            <div class="col-lg-8">
+              <div class="search-box-wrap">
+                <div class="input-group search-group">
+                  <span class="input-group-text search-icon"><i class="fas fa-search"></i></span>
+                  <input type="text" id="churchSearch" class="form-control search-input"
+                    placeholder="Cari nama gereja atau wilayah..." />
+                  <select class="form-select search-select" id="wilayahFilter" onchange="filterChurches()">
+                    <option value="">Semua Wilayah</option>
+                    <option>Jayapura Kota</option>
+                    <option>Jayapura Kabupaten</option>
+                    <option>Pegunungan Bintang</option>
+                    <option>Lanny Jaya</option>
+                    <option>Manokwari</option>
+                    <option>Sorong</option>
+                    <option>Merauke</option>
+                    <option>Timika</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="churchList" class="row g-3">
+            <div class="col-md-6 col-lg-4 church-item" data-wilayah="Jayapura Kota">
+              <div class="church-card">
+                <div class="church-icon"><i class="fas fa-church"></i></div>
+                <div>
+                  <h5>GKKI Immanuel Kotaraja</h5>
+                  <p><i class="fas fa-map-marker-alt me-1 text-gold"></i>Jl. Percetakan, Kotaraja – Jayapura</p>
+                  <p><i class="fas fa-user me-1 text-gold"></i>Pdt. Yohanes Manufandu</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4 church-item" data-wilayah="Jayapura Kota">
+              <div class="church-card">
+                <div class="church-icon"><i class="fas fa-church"></i></div>
+                <div>
+                  <h5>GKKI Bukit Sion Abepura</h5>
+                  <p><i class="fas fa-map-marker-alt me-1 text-gold"></i>Jl. Raya Abepura – Jayapura</p>
+                  <p><i class="fas fa-user me-1 text-gold"></i>Pdt. Marthina Waromi</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4 church-item" data-wilayah="Pegunungan Bintang">
+              <div class="church-card">
+                <div class="church-icon"><i class="fas fa-church"></i></div>
+                <div>
+                  <h5>GKKI Oksibil</h5>
+                  <p><i class="fas fa-map-marker-alt me-1 text-gold"></i>Oksibil – Pegunungan Bintang</p>
+                  <p><i class="fas fa-user me-1 text-gold"></i>Ev. Soleman Yekwam</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4 church-item" data-wilayah="Manokwari">
+              <div class="church-card">
+                <div class="church-icon"><i class="fas fa-church"></i></div>
+                <div>
+                  <h5>GKKI Manokwari Indah</h5>
+                  <p><i class="fas fa-map-marker-alt me-1 text-gold"></i>Jl. Bhayangkara – Manokwari</p>
+                  <p><i class="fas fa-user me-1 text-gold"></i>Pdt. Bernadus Rumbino</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4 church-item" data-wilayah="Sorong">
+              <div class="church-card">
+                <div class="church-icon"><i class="fas fa-church"></i></div>
+                <div>
+                  <h5>GKKI Kalam Kudus Sorong</h5>
+                  <p><i class="fas fa-map-marker-alt me-1 text-gold"></i>Jl. Diponegoro – Sorong</p>
+                  <p><i class="fas fa-user me-1 text-gold"></i>Pdt. Ronal Kamma</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4 church-item" data-wilayah="Lanny Jaya">
+              <div class="church-card">
+                <div class="church-icon"><i class="fas fa-church"></i></div>
+                <div>
+                  <h5>GKKI Tiom</h5>
+                  <p><i class="fas fa-map-marker-alt me-1 text-gold"></i>Tiom – Lanny Jaya</p>
+                  <p><i class="fas fa-user me-1 text-gold"></i>Pdt. Yusuf Wanimbo</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PAGE: MEDIA ========== -->
+    <section id="page-media" class="page">
+      <div class="page-hero-sm">
+        <div class="page-hero-overlay"></div>
+        <div class="container-xl text-center py-5">
+          <p class="section-overtitle">INFORMASI & DOKUMENTASI</p>
+          <h1 class="page-hero-title">Media & Berita</h1>
+        </div>
+      </div>
+      <div class="section-container">
+        <div class="container-xl">
+          <ul class="nav nav-tabs-gold mb-5 justify-content-center" id="mediaTabs">
+            <li class="nav-item"><a class="nav-tab-link active" href="#" onclick="switchTab('tab-berita', this)"><i
+                  class="fas fa-newspaper me-1"></i>Berita</a></li>
+            <li class="nav-item"><a class="nav-tab-link" href="#" onclick="switchTab('tab-galeri', this)"><i
+                  class="fas fa-images me-1"></i>Galeri Foto</a></li>
+            <li class="nav-item"><a class="nav-tab-link" href="#" onclick="switchTab('tab-pengumuman', this)"><i
+                  class="fas fa-bullhorn me-1"></i>Pengumuman</a></li>
+          </ul>
+
+          <div id="tab-berita" class="tab-content-panel active">
+            <div class="row g-4">
+              <div class="col-lg-4 col-md-6" data-aos="fade-up">
+                <div class="news-card">
+                  <div class="news-img-wrap"><img src="https://placehold.co/500x300" alt="Berita" /><span
+                      class="news-badge">Terbaru</span></div>
+                  <div class="news-body">
+                    <p class="news-date"><i class="fas fa-calendar me-1"></i>15 Juni 2025</p>
+                    <h5 class="news-title">Sidang Sinode KINGMI Papua ke-XXIV</h5>
+                    <p class="news-excerpt">Persiapan sidang sinode berjalan dengan baik. Ratusan utusan dari seluruh
+                      Papua telah mendaftarkan diri...</p><a href="#" class="news-link">Baca <i
+                        class="fas fa-arrow-right"></i></a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="news-card">
+                  <div class="news-img-wrap"><img src="https://placehold.co/500x300" alt="Berita" /><span
+                      class="news-badge badge-red">Kegiatan</span></div>
+                  <div class="news-body">
+                    <p class="news-date"><i class="fas fa-calendar me-1"></i>3 Juni 2025</p>
+                    <h5 class="news-title">Seminar Penguatan Iman & Keluarga</h5>
+                    <p class="news-excerpt">Dihadiri oleh lebih dari 300 peserta dari berbagai wilayah Papua...</p><a
+                      href="#" class="news-link">Baca <i class="fas fa-arrow-right"></i></a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="news-card">
+                  <div class="news-img-wrap"><img src="https://placehold.co/500x300" alt="Berita" /><span
+                      class="news-badge badge-blue">Misi</span></div>
+                  <div class="news-body">
+                    <p class="news-date"><i class="fas fa-calendar me-1"></i>28 Mei 2025</p>
+                    <h5 class="news-title">Tim Misi Jangkau Pegunungan Bintang</h5>
+                    <p class="news-excerpt">Tiga kampung terpencil kini telah mendengar kabar sukacita Injil Kristus...
+                    </p><a href="#" class="news-link">Baca <i class="fas fa-arrow-right"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="tab-galeri" class="tab-content-panel">
+            <div class="row g-3">
+              <div class="col-6 col-md-4 col-lg-3">
+                <div class="gallery-item"><img src="https://placehold.co/400x300" class="w-100" alt="Galeri" />
+                  <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="col-6 col-md-4 col-lg-3">
+                <div class="gallery-item"><img src="https://placehold.co/400x300" class="w-100" alt="Galeri" />
+                  <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="col-6 col-md-4 col-lg-3">
+                <div class="gallery-item"><img src="https://placehold.co/400x300" class="w-100" alt="Galeri" />
+                  <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="col-6 col-md-4 col-lg-3">
+                <div class="gallery-item"><img src="https://placehold.co/400x300" class="w-100" alt="Galeri" />
+                  <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="col-6 col-md-4 col-lg-3">
+                <div class="gallery-item"><img src="https://placehold.co/400x300" class="w-100" alt="Galeri" />
+                  <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="col-6 col-md-4 col-lg-3">
+                <div class="gallery-item"><img src="https://placehold.co/400x300" class="w-100" alt="Galeri" />
+                  <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="col-6 col-md-4 col-lg-3">
+                <div class="gallery-item"><img src="https://placehold.co/400x300" class="w-100" alt="Galeri" />
+                  <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="col-6 col-md-4 col-lg-3">
+                <div class="gallery-item"><img src="https://placehold.co/400x300" class="w-100" alt="Galeri" />
+                  <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="tab-pengumuman" class="tab-content-panel">
+            <div class="row g-3">
+              <div class="col-12">
+                <div class="pengumuman-item"><span class="pengum-badge bg-danger">Penting</span>
+                  <div>
+                    <h5>Pendaftaran Utusan Sidang Sinode ke-XXIV</h5>
+                    <p>Batas pendaftaran utusan gereja lokal adalah tanggal 30 Juni 2025. Harap segera mendaftar melalui
+                      kantor sinode.</p><small class="text-muted">Diposting: 10 Juni 2025</small>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="pengumuman-item"><span class="pengum-badge bg-primary">Info</span>
+                  <div>
+                    <h5>Perubahan Jadwal Persidangan Wilayah</h5>
+                    <p>Persidangan Wilayah Jayapura dipindahkan dari tanggal 20 ke 25 Juli 2025 karena alasan teknis.
+                    </p><small class="text-muted">Diposting: 5 Juni 2025</small>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="pengumuman-item"><span class="pengum-badge bg-success">Kegiatan</span>
+                  <div>
+                    <h5>Pembukaan Pendaftaran Retreat AMKI 2025</h5>
+                    <p>Retreat Nasional AMKI akan diadakan 1-5 Agustus 2025 di Sentani. Pendaftaran dibuka hingga 20
+                      Juli 2025.</p><small class="text-muted">Diposting: 1 Juni 2025</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PAGE: UNDUHAN ========== -->
+    <section id="page-unduhan" class="page">
+      <div class="page-hero-sm">
+        <div class="page-hero-overlay"></div>
+        <div class="container-xl text-center py-5">
+          <h1 class="page-hero-title">Pusat Unduhan</h1>
+        </div>
+      </div>
+      <div class="section-container">
+        <div class="container-xl">
+          <div class="row g-4">
+            <div class="col-md-6">
+              <h4 class="unduhan-cat-title"><i class="fas fa-book me-2 text-gold"></i>Tata Gereja</h4>
+              <div class="unduhan-list">
+                <div class="unduhan-item"><i class="fas fa-file-pdf text-red fa-2x"></i>
+                  <div>
+                    <p class="mb-0 fw-bold">Tata Gereja KINGMI Papua 2022</p><small class="text-muted">PDF • 2.4 MB •
+                      Update: Jan 2022</small>
+                  </div><a href="#" class="btn btn-sm btn-outline-gold ms-auto"><i class="fas fa-download"></i></a>
+                </div>
+                <div class="unduhan-item"><i class="fas fa-file-pdf text-red fa-2x"></i>
+                  <div>
+                    <p class="mb-0 fw-bold">Peraturan Dalam Organisasi (PDO)</p><small class="text-muted">PDF • 1.8 MB •
+                      Update: Jan 2022</small>
+                  </div><a href="#" class="btn btn-sm btn-outline-gold ms-auto"><i class="fas fa-download"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <h4 class="unduhan-cat-title"><i class="fas fa-music me-2 text-gold"></i>Liturgi & Ibadah</h4>
+              <div class="unduhan-list">
+                <div class="unduhan-item"><i class="fas fa-file-word text-blue fa-2x"></i>
+                  <div>
+                    <p class="mb-0 fw-bold">Tata Ibadah Minggu</p><small class="text-muted">DOCX • 450 KB</small>
+                  </div><a href="#" class="btn btn-sm btn-outline-gold ms-auto"><i class="fas fa-download"></i></a>
+                </div>
+                <div class="unduhan-item"><i class="fas fa-file-word text-blue fa-2x"></i>
+                  <div>
+                    <p class="mb-0 fw-bold">Liturgi Perjamuan Kudus</p><small class="text-muted">DOCX • 380 KB</small>
+                  </div><a href="#" class="btn btn-sm btn-outline-gold ms-auto"><i class="fas fa-download"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <h4 class="unduhan-cat-title"><i class="fas fa-stamp me-2 text-gold"></i>Surat Keputusan</h4>
+              <div class="unduhan-list">
+                <div class="unduhan-item"><i class="fas fa-file-pdf text-red fa-2x"></i>
+                  <div>
+                    <p class="mb-0 fw-bold">SK BPH Periode 2022–2027</p><small class="text-muted">PDF • 1.2 MB</small>
+                  </div><a href="#" class="btn btn-sm btn-outline-gold ms-auto"><i class="fas fa-download"></i></a>
+                </div>
+                <div class="unduhan-item"><i class="fas fa-file-pdf text-red fa-2x"></i>
+                  <div>
+                    <p class="mb-0 fw-bold">SK Program Kerja Sinode 2024</p><small class="text-muted">PDF • 900
+                      KB</small>
+                  </div><a href="#" class="btn btn-sm btn-outline-gold ms-auto"><i class="fas fa-download"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <h4 class="unduhan-cat-title"><i class="fas fa-forms me-2 text-gold"></i>Formulir</h4>
+              <div class="unduhan-list">
+                <div class="unduhan-item"><i class="fas fa-file-alt text-gold fa-2x"></i>
+                  <div>
+                    <p class="mb-0 fw-bold">Formulir Permohonan Surat Pindah Jemaat</p><small class="text-muted">DOCX •
+                      120 KB</small>
+                  </div><a href="#" class="btn btn-sm btn-outline-gold ms-auto"><i class="fas fa-download"></i></a>
+                </div>
+                <div class="unduhan-item"><i class="fas fa-file-alt text-gold fa-2x"></i>
+                  <div>
+                    <p class="mb-0 fw-bold">Formulir Pelaporan Jemaat Tahunan</p><small class="text-muted">XLSX • 250
+                      KB</small>
+                  </div><a href="#" class="btn btn-sm btn-outline-gold ms-auto"><i class="fas fa-download"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PAGE: KALENDER ========== -->
+    <section id="page-kalender" class="page">
+      <div class="page-hero-sm">
+        <div class="page-hero-overlay"></div>
+        <div class="container-xl text-center py-5">
+          <h1 class="page-hero-title">Kalender & Jadwal Event</h1>
+        </div>
+      </div>
+      <div class="section-container">
+        <div class="container-xl">
+          <div class="row g-4">
+            <div class="col-lg-8">
+              <h3 class="text-gold mb-4"><i class="fas fa-calendar-alt me-2"></i>Agenda Mendatang</h3>
+              <div class="event-list" id="eventList">
+                <div class="event-item">
+                  <div class="event-date-box"><span class="ev-day">24</span><span class="ev-mon">JUN</span></div>
+                  <div class="event-info">
+                    <h5>Sidang Sinode ke-XXIV</h5>
+                    <p><i class="fas fa-map-marker-alt me-1 text-gold"></i>GOR Cenderawasih, Jayapura</p>
+                    <p><i class="fas fa-clock me-1 text-gold"></i>08:00 – selesai</p>
+                  </div>
+                  <div class="event-actions">
+                    <span class="event-badge badge-sinode">Sinode</span>
+                    <button class="btn btn-sm btn-gold mt-2"
+                      onclick="addToCalendar('Sidang Sinode ke-XXIV','2025-06-24')"><i
+                        class="fas fa-calendar-plus me-1"></i>Add to Calendar</button>
+                  </div>
+                </div>
+                <div class="event-item">
+                  <div class="event-date-box"><span class="ev-day">01</span><span class="ev-mon">AGU</span></div>
+                  <div class="event-info">
+                    <h5>Retreat Nasional AMKI 2025</h5>
+                    <p><i class="fas fa-map-marker-alt me-1 text-gold"></i>Hotel Sentani, Sentani</p>
+                    <p><i class="fas fa-clock me-1 text-gold"></i>1 – 5 Agustus 2025</p>
+                  </div>
+                  <div class="event-actions">
+                    <span class="event-badge badge-amki">AMKI</span>
+                    <button class="btn btn-sm btn-gold mt-2"
+                      onclick="addToCalendar('Retreat Nasional AMKI 2025','2025-08-01')"><i
+                        class="fas fa-calendar-plus me-1"></i>Add to Calendar</button>
+                  </div>
+                </div>
+                <div class="event-item">
+                  <div class="event-date-box"><span class="ev-day">15</span><span class="ev-mon">SEP</span></div>
+                  <div class="event-info">
+                    <h5>Seminar Kepemimpinan Gereja</h5>
+                    <p><i class="fas fa-map-marker-alt me-1 text-gold"></i>Aula Kantor Sinode, Jayapura</p>
+                    <p><i class="fas fa-clock me-1 text-gold"></i>08:00 – 17:00</p>
+                  </div>
+                  <div class="event-actions">
+                    <span class="event-badge badge-seminar">Seminar</span>
+                    <button class="btn btn-sm btn-gold mt-2"
+                      onclick="addToCalendar('Seminar Kepemimpinan Gereja','2025-09-15')"><i
+                        class="fas fa-calendar-plus me-1"></i>Add to Calendar</button>
+                  </div>
+                </div>
+                <div class="event-item">
+                  <div class="event-date-box"><span class="ev-day">05</span><span class="ev-mon">OKT</span></div>
+                  <div class="event-info">
+                    <h5>Konferensi Penginjilan Papua</h5>
+                    <p><i class="fas fa-map-marker-alt me-1 text-gold"></i>Gereja Pusat, Jayapura</p>
+                    <p><i class="fas fa-clock me-1 text-gold"></i>3 hari, 05 – 07 Oktober</p>
+                  </div>
+                  <div class="event-actions">
+                    <span class="event-badge badge-misi">Misi</span>
+                    <button class="btn btn-sm btn-gold mt-2"
+                      onclick="addToCalendar('Konferensi Penginjilan Papua','2025-10-05')"><i
+                        class="fas fa-calendar-plus me-1"></i>Add to Calendar</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="jadwal-ibadah-card">
+                <h4><i class="fas fa-clock me-2 text-gold"></i>Jadwal Ibadah Rutin</h4>
+                <div class="jadwal-item"><span class="jadwal-hari">Minggu</span>
+                  <div>
+                    <p>Ibadah Umum I: <strong>07:00</strong></p>
+                    <p>Ibadah Umum II: <strong>10:00</strong></p>
+                    <p>Ibadah Remaja: <strong>16:00</strong></p>
+                  </div>
+                </div>
+                <div class="jadwal-item"><span class="jadwal-hari">Rabu</span>
+                  <div>
+                    <p>Ibadah Tengah Minggu: <strong>18:00</strong></p>
+                  </div>
+                </div>
+                <div class="jadwal-item"><span class="jadwal-hari">Jumat</span>
+                  <div>
+                    <p>Doa Malam: <strong>19:00</strong></p>
+                  </div>
+                </div>
+                <div class="jadwal-item"><span class="jadwal-hari">Sabtu</span>
+                  <div>
+                    <p>PA Pemuda: <strong>16:00</strong></p>
+                    <p>Ibadah Anak: <strong>10:00</strong></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PAGE: DONASI ========== -->
+    <section id="page-donasi" class="page">
+      <div class="page-hero-sm" style="background: linear-gradient(135deg,#3d0000,#1a0a2e)">
+        <div class="page-hero-overlay"></div>
+        <div class="container-xl text-center py-5">
+          <p class="section-overtitle">PERSEMBAHAN DIGITAL</p>
+          <h1 class="page-hero-title">Persembahan & Donasi</h1>
+          <p class="text-gold-light">"Berilah dan kamu akan diberi..." — Lukas 6:38</p>
+        </div>
+      </div>
+      <div class="section-container">
+        <div class="container-xl">
+          <div class="row g-4 justify-content-center">
+            <!-- QRIS -->
+            <div class="col-md-5">
+              <div class="donasi-card text-center">
+                <div class="donasi-header"><i class="fas fa-qrcode fa-3x text-gold mb-3"></i>
+                  <h4>Scan QRIS</h4>
+                  <p class="text-muted">Tersedia di semua aplikasi dompet digital</p>
+                </div>
+                <div class="qris-wrap">
+                  <img src="https://placehold.co/250x250" alt="QRIS KINGMI Papua" class="qris-img" />
+                  <p class="mt-2 text-muted small">KINGMI Sinode Papua</p>
+                </div>
+                <div class="supported-apps mt-3">
+                  <span><i class="fas fa-check-circle text-success me-1"></i>GoPay</span>
+                  <span><i class="fas fa-check-circle text-success me-1"></i>OVO</span>
+                  <span><i class="fas fa-check-circle text-success me-1"></i>Dana</span>
+                  <span><i class="fas fa-check-circle text-success me-1"></i>ShopeePay</span>
+                  <span><i class="fas fa-check-circle text-success me-1"></i>m-Banking</span>
+                </div>
+              </div>
+            </div>
+            <!-- Transfer Bank -->
+            <div class="col-md-7">
+              <div class="donasi-card">
+                <h4 class="text-gold mb-4"><i class="fas fa-university me-2"></i>Transfer Bank</h4>
+                <div class="bank-list">
+                  <div class="bank-item">
+                    <div class="bank-logo-placeholder bg-blue-dark">BRI</div>
+                    <div>
+                      <p class="bank-name">Bank BRI</p>
+                      <p class="bank-rek">1234-5678-9012-3456</p>
+                      <p class="bank-an">a.n. Sinode KINGMI Papua</p>
+                    </div><button class="btn btn-sm btn-outline-gold ms-auto" onclick="copyText('1234567890123456')"><i
+                        class="fas fa-copy me-1"></i>Salin</button>
+                  </div>
+                  <div class="bank-item">
+                    <div class="bank-logo-placeholder bg-orange">Mandiri</div>
+                    <div>
+                      <p class="bank-name">Bank Mandiri</p>
+                      <p class="bank-rek">1450-0012-3456-789</p>
+                      <p class="bank-an">a.n. Sinode KINGMI Papua</p>
+                    </div><button class="btn btn-sm btn-outline-gold ms-auto" onclick="copyText('145000123456789')"><i
+                        class="fas fa-copy me-1"></i>Salin</button>
+                  </div>
+                  <div class="bank-item">
+                    <div class="bank-logo-placeholder bg-dark-blue">BNI</div>
+                    <div>
+                      <p class="bank-name">Bank BNI</p>
+                      <p class="bank-rek">0312-4567-89</p>
+                      <p class="bank-an">a.n. Sinode KINGMI Papua</p>
+                    </div><button class="btn btn-sm btn-outline-gold ms-auto" onclick="copyText('031245678')"><i
+                        class="fas fa-copy me-1"></i>Salin</button>
+                  </div>
+                </div>
+                <div class="konfirmasi-wa mt-4">
+                  <h5><i class="fas fa-whatsapp-square me-2 text-success"></i>Konfirmasi via WhatsApp</h5>
+                  <p class="text-muted small">Setelah transfer, kirim bukti transfer ke WhatsApp kami untuk konfirmasi
+                    otomatis.</p>
+                  <a href="https://wa.me/6281234567890?text=Halo%2C%20saya%20ingin%20konfirmasi%20persembahan%20ke%20Sinode%20KINGMI%20Papua.%20Nama%3A%20%0ANominal%3A%20%0ATanggal%3A%20"
+                    target="_blank" class="btn btn-success btn-wa">
+                    <i class="fab fa-whatsapp me-2"></i>Konfirmasi WhatsApp
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="ayat-donasi text-center mt-5">
+            <i class="fas fa-quote-left text-gold me-2"></i>
+            <em>"Orang yang menabur sedikit, akan menuai sedikit pula, dan orang yang menabur banyak, akan menuai banyak
+              pula."</em>
+            <i class="fas fa-quote-right text-gold ms-2"></i>
+            <p class="text-gold mt-2">— 2 Korintus 9:6 —</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PAGE: KONTAK ========== -->
+    <section id="page-kontak" class="page">
+      <div class="page-hero-sm">
+        <div class="page-hero-overlay"></div>
+        <div class="container-xl text-center py-5">
+          <p class="section-overtitle">HUBUNGI KAMI</p>
+          <h1 class="page-hero-title">Kontak & Lokasi</h1>
+        </div>
+      </div>
+      <div class="section-container">
+        <div class="container-xl">
+          <div class="row g-5">
+            <div class="col-lg-5">
+              <h3 class="text-gold mb-4"><i class="fas fa-info-circle me-2"></i>Informasi Kontak</h3>
+              <div class="kontak-info-list">
+                <div class="kontak-info-item"><i class="fas fa-map-marker-alt text-gold"></i>
+                  <div>
+                    <h5>Alamat Kantor Pusat</h5>
+                    <p>Jl. Kemah Injil No. 1, Abepura,<br>Kota Jayapura, Papua – 99351</p>
+                  </div>
+                </div>
+                <div class="kontak-info-item"><i class="fas fa-phone text-gold"></i>
+                  <div>
+                    <h5>Telepon</h5>
+                    <p>(0967) 123-456</p>
+                  </div>
+                </div>
+                <div class="kontak-info-item"><i class="fab fa-whatsapp text-success"></i>
+                  <div>
+                    <h5>WhatsApp</h5>
+                    <p>+62 812-3456-7890</p>
+                  </div>
+                </div>
+                <div class="kontak-info-item"><i class="fas fa-envelope text-gold"></i>
+                  <div>
+                    <h5>Email</h5>
+                    <p>info@sinodekingmipapua.org</p>
+                  </div>
+                </div>
+                <div class="kontak-info-item"><i class="fas fa-clock text-gold"></i>
+                  <div>
+                    <h5>Jam Operasional</h5>
+                    <p>Senin – Jumat: 08:00 – 16:00 WIT</p>
+                  </div>
+                </div>
+              </div>
+              <div class="sosmed-links mt-4">
+                <a href="#" class="sosmed-btn fb"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="sosmed-btn yt"><i class="fab fa-youtube"></i></a>
+                <a href="#" class="sosmed-btn ig"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="sosmed-btn wa"><i class="fab fa-whatsapp"></i></a>
+              </div>
+            </div>
+            <div class="col-lg-7">
+              <div class="map-wrap mb-4">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31813.278!2d140.68!3d-2.59!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMsKwMzUnMjQuMCJTIDE0MDKWNDQ'MjQuMCJF!5e0!3m2!1sid!2sid!4v1234567890"
+                  width="100%" height="250" style="border:0;border-radius:8px" allowfullscreen loading="lazy"></iframe>
+              </div>
+              <div class="pesan-card">
+                <h4 class="text-gold mb-4"><i class="fas fa-paper-plane me-2"></i>Kirim Pesan</h4>
+                <div class="row g-3">
+                  <div class="col-md-6"><input type="text" class="form-control form-control-dark"
+                      placeholder="Nama Lengkap" /></div>
+                  <div class="col-md-6"><input type="email" class="form-control form-control-dark"
+                      placeholder="Email" /></div>
+                  <div class="col-12"><input type="text" class="form-control form-control-dark" placeholder="Subjek" />
+                  </div>
+                  <div class="col-12"><textarea class="form-control form-control-dark" rows="4"
+                      placeholder="Tulis pesan Anda..."></textarea></div>
+                  <div class="col-12"><button class="btn btn-gold w-100"><i class="fas fa-paper-plane me-2"></i>Kirim
+                      Pesan</button></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="container-xl">
+        <div class="row g-5">
+          <div class="col-lg-4">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <img src="https://placehold.co/60x60" alt="Logo KINGMI"
+                style="width:60px;border-radius:50%;border:2px solid var(--gold)" />
+              <div>
+                <div class="footer-brand-title">KINGMI Papua</div>
+                <div class="footer-brand-sub">Gereja Kemah Injil (KINGMI) di Tanah Papua</div>
+              </div>
+            </div>
+            <p class="footer-desc">Melayani dengan kasih, memberitakan Injil, membangun jemaat yang dewasa dan berbuah
+              di seluruh Tanah Papua.</p>
+            <div class="footer-sosmed mt-3">
+              <a href="#" class="footer-sosmed-btn"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="footer-sosmed-btn"><i class="fab fa-youtube"></i></a>
+              <a href="#" class="footer-sosmed-btn"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="footer-sosmed-btn"><i class="fab fa-whatsapp"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-6">
+            <h5 class="footer-heading">Navigasi</h5>
+            <ul class="footer-links">
+              <li><a href="#" onclick="showPage('beranda')">Beranda</a></li>
+              <li><a href="#" onclick="showPage('sejarah')">Sejarah</a></li>
+              <li><a href="#" onclick="showPage('visi-misi')">Visi & Misi</a></li>
+              <li><a href="#" onclick="showPage('struktur')">Struktur Org.</a></li>
+              <li><a href="#" onclick="showPage('amki')">AMKI</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-2 col-md-6">
+            <h5 class="footer-heading">Layanan</h5>
+            <ul class="footer-links">
+              <li><a href="#" onclick="showPage('direktori')">Cari Gereja</a></li>
+              <li><a href="#" onclick="showPage('kalender')">Jadwal Ibadah</a></li>
+              <li><a href="#" onclick="showPage('donasi')">Persembahan</a></li>
+              <li><a href="#" onclick="showPage('unduhan')">Unduhan</a></li>
+              <li><a href="#" onclick="showPage('media')">Media</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <h5 class="footer-heading">Kontak</h5>
+            <div class="footer-kontak">
+              <p><i class="fas fa-map-marker-alt text-gold me-2"></i>Jl. Sam Ratulangi No.13 Kota Jayapura</p>
+              <p><i class="fas fa-phone text-gold me-2"></i>(0967) 123-456</p>
+              <p><i class="fas fa-envelope text-gold me-2"></i>info@sinodekingmipapua.org</p>
+              <p><i class="fas fa-globe text-gold me-2"></i>www.sinodekingmipapua.org</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container-xl d-flex flex-column flex-md-row justify-content-between align-items-center">
+        <p class="mb-0">© 2026 Sinode KINGMI Papua. Hak Cipta Dilindungi.</p>
+        <p class="mb-0 text-gold-light">"Berubah untuk Menjadi Kuat" — Roma 12:1-2</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast-notif" class="toast-notif"><i class="fas fa-check-circle me-2"></i><span
+      id="toast-msg">Berhasil!</span></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
